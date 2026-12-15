@@ -529,7 +529,7 @@ function createOfferList(product) {
     label.append(name, price);
 
     const link = document.createElement("a");
-    const enquiry = `Hello KALRO DRI Naivasha, I am interested in ${product.title} - ${offer.name} (${offer.price}). Please share availability and more details.`;
+    const enquiry = `Hello KALRO, I am interested in ${product.title} - ${offer.name} (${offer.price}). Please share availability and more details.`;
     link.className = "whatsapp-link";
     link.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(enquiry)}`;
     link.target = "_blank";
