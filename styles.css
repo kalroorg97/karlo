@@ -132,6 +132,7 @@ nav { height:40px; border-top:1px dashed #bcc5be; background:#fff; }
 .footer-grid h2 { margin:0 0 12px; color:#18713f; font-size:16px; }
 .footer-grid a { display:block; margin:7px 0; color:#18713f; }
 .footer-grid p { margin:0; line-height:1.7; }
+.footer-grid p a { display:inline; margin:0; color:inherit; }
 .footer-social { display:flex; gap:12px; }
 .footer-social a { min-width:38px; height:38px; display:grid; place-items:center; border:1px solid #18713f; border-radius:50%; font-size:11px; }
 .footer-bottom { background:#18713f; color:white; padding:12px 0; font-size:11px; text-align:center; }
