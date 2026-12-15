@@ -397,7 +397,7 @@ const farmProducts = [
   }
 ];
 
-const whatsappNumber = "254743752569";
+const whatsappNumber = "254737744400";
 const productGrid = document.querySelector("#product-grid");
 const productFilters = document.querySelector("#product-filters");
 const productCount = document.querySelector("#product-count");
