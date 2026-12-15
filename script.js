@@ -389,10 +389,16 @@ const farmProducts = [
     title: "Fodder choppers and farm machinery",
     image: "New%20folder/IMG-20261215-WA0049.jpg",
     imageAlt: "Fodder chopper and farm machinery",
-    description: "Browse the available farm machinery photos. Ask the Naivasha team for current models, specifications and prices.",
-    details: ["Specifications and prices were not provided; please enquire for current information."],
+    description: "Chaff cutters from KALRO DRI Naivasha, with cash and instalment payment options.",
+    details: ["Free home delivery, installation and training."],
     offers: [
-      { name: "Machine model and current price", price: "Please enquire" }
+      { name: "Manual chaff cutter", price: "Cash KSh 17,000 | Deposit KSh 3,400 | Monthly KSh 1,430 × 12" },
+      { name: "5HP petrol - 2 blades", price: "Cash KSh 28,000 | Deposit KSh 5,600 | Monthly KSh 2,350 × 12" },
+      { name: "7.5HP petrol - 3 blades", price: "Cash KSh 35,000 | Deposit KSh 7,000 | Monthly KSh 2,940 × 12" },
+      { name: "2HP electric - 2 blades", price: "Cash KSh 35,000 | Deposit KSh 7,000 | Monthly KSh 2,940 × 12" },
+      { name: "2HP electric - 3 blades, 2 rollers", price: "Cash KSh 41,000 | Deposit KSh 8,200 | Monthly KSh 3,440 × 12" },
+      { name: "3HP electric - 3 blades, 3 rollers", price: "Cash KSh 45,000 | Deposit KSh 9,000 | Monthly KSh 3,570 × 12" },
+      { name: "5HP electric - 4 blades (heavy duty)", price: "Cash KSh 55,000 | Deposit KSh 11,000 | Monthly KSh 3,700 × 15" }
     ]
   }
 ];
