@@ -204,6 +204,41 @@ const farmProducts = [
     ]
   },
   {
+    category: "Fodder seeds",
+    title: "Fodder seeds",
+    image: "New%20folder%20(2)/IMG-20261216-WA0030.jpg",
+    imageAlt: "Lucerne fodder seed package",
+    description: "Fodder seeds available from KALRO Naivasha for livestock feeding and pasture establishment.",
+    details: [
+      "Located at KALRO Naivasha along the Nakuru-Naivasha Road, next to Delamare Farm.",
+      "Countrywide deliveries are available through courier and PSV services."
+    ],
+    offers: [
+      { name: "Lucerne seeds", price: "KSh 1,250 per kg" },
+      { name: "Calliandra seeds", price: "KSh 650 per kg" },
+      { name: "Desmodium seeds", price: "KSh 450 per kg" },
+      { name: "Brachiaria seeds", price: "KSh 1,200 per kg" },
+      { name: "Sudan grass seeds", price: "KSh 350 per kg" },
+      { name: "Boma Rhodes seeds", price: "KSh 450 per kg" }
+    ]
+  },
+  {
+    category: "Visit & booking",
+    title: "Farm visit appointment",
+    image: "New%20folder%20(2)/IMG-20261216-WA0032.jpg",
+    imageAlt: "Boma Rhodes fodder seed package",
+    description: "Book a guided farm visit to view and purchase animals at KALRO Naivasha.",
+    details: [
+      "KSh 500 covers the guidebook and training and is non-refundable.",
+      "KSh 15,000 is a refundable animal purchase deposit.",
+      "The deposit is deducted from the animal purchase price if you buy animals during the visit.",
+      "If you do not purchase animals, the KSh 15,000 deposit is refunded."
+    ],
+    offers: [
+      { name: "Appointment booking fee", price: "KSh 15,500" }
+    ]
+  },
+  {
     category: "Birds",
     title: "Birds on sale",
     image: "New%20folder/IMG-20261215-WA0093.jpg",
@@ -471,10 +506,26 @@ const productPhotoRanges = {
   "Premium Hampshire sheep": [],
   "Boer goats": [[195, 219]],
   "Certified potato seeds": [[220, 237]],
+  "Fodder seeds": [],
+  "Farm visit appointment": [],
   "Fodder choppers and farm machinery": [[38, 56]]
 };
 
 const additionalProductPhotos = {
+  "Fodder seeds": [
+    "New%20folder%20(2)/IMG-20261216-WA0025.jpg",
+    "New%20folder%20(2)/IMG-20261216-WA0025(1).jpg",
+    "New%20folder%20(2)/IMG-20261216-WA0026.jpg",
+    "New%20folder%20(2)/IMG-20261216-WA0027.jpg",
+    "New%20folder%20(2)/IMG-20261216-WA0028.jpg",
+    "New%20folder%20(2)/IMG-20261216-WA0029.jpg",
+    "New%20folder%20(2)/IMG-20261216-WA0030.jpg",
+    "New%20folder%20(2)/IMG-20261216-WA0031.jpg",
+    "New%20folder%20(2)/IMG-20261216-WA0032.jpg"
+  ],
+  "Farm visit appointment": [
+    "New%20folder%20(2)/IMG-20261216-WA0032.jpg"
+  ],
   "Pure Sahiwal, Boran and Brahman cattle": [
     "photos/IMG-20261216-WA0024.jpg",
     "photos/IMG-20261216-WA0009.jpg",
