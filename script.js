@@ -157,6 +157,20 @@ const farmProducts = [
     ]
   },
   {
+    category: "Beef cattle",
+    title: "Pure Sahiwal, Boran and Brahman cattle",
+    image: "photos/IMG-20261216-WA0024.jpg",
+    imageAlt: "Purebred cattle available at KALRO Naivasha",
+    description: "Pure Sahiwal, Boran and Brahman cattle for sale at KALRO DTI Naivasha. Prices vary depending on age, breed and production potential.",
+    details: ["Location: KALRO DTI Naivasha."],
+    offers: [
+      { name: "Calves (4-5 months old)", price: "KSh 20,000-50,000" },
+      { name: "Calves (7-8 months old)", price: "KSh 35,000-50,000" },
+      { name: "Heifers at maturity", price: "KSh 60,000-75,000" },
+      { name: "First-timer in-calf heifers", price: "KSh 110,000-150,000" }
+    ]
+  },
+  {
     category: "Poultry equipment",
     title: "Quality layer cages",
     image: "New%20folder/IMG-20261215-WA0024.jpg",
@@ -340,6 +354,19 @@ const farmProducts = [
   },
   {
     category: "Sheep",
+    title: "Premium Hampshire sheep",
+    image: "photos/IMG-20261216-WA0005.jpg",
+    imageAlt: "Hampshire sheep available at KALRO Naivasha",
+    description: "Premium Hampshire sheep, known for fast growth, excellent meat quality and strong adaptability.",
+    details: ["Location: KALRO DTI Naivasha.", "Free delivery countrywide. Contact us to confirm availability."],
+    offers: [
+      { name: "Healthy lambs", price: "KSh 6,000" },
+      { name: "Breeding rams (ready to serve)", price: "KSh 11,000-30,000" },
+      { name: "Pregnant and lactating ewes", price: "KSh 16,000-27,000" }
+    ]
+  },
+  {
+    category: "Sheep",
     title: "Black-head Dorper sheep",
     image: "New%20folder/IMG-20261215-WA0197.jpg",
     imageAlt: "Black-head Dorper sheep",
@@ -428,6 +455,7 @@ farmImageFiles.push("Killy.jpg");
 const farmImageUrls = farmImageFiles.map(fileName => `New%20folder/${encodeURIComponent(fileName)}`);
 const productPhotoRanges = {
   "Quality dairy cattle": [[0, 10], [21, 21], [31, 31], [33, 35], [57, 57], [59, 59], [62, 64], [66, 68], [70, 70], [72, 73], [76, 77], [79, 81], [85, 87], [89, 89], [91, 94], [96, 99], [103, 106]],
+  "Pure Sahiwal, Boran and Brahman cattle": [],
   "Quality layer cages": [[11, 20], [22, 24]],
   "Fodder planting materials": [[25, 30], [32, 32], [36, 37], [58, 58], [60, 61], [65, 65], [69, 69], [71, 71], [74, 75], [78, 78], [84, 84], [88, 88], [90, 90], [95, 95], [100, 102], [107, 109]],
   "Birds on sale": [[82, 83], [110, 115], [133, 143]],
@@ -440,12 +468,36 @@ const productPhotoRanges = {
   "Decomposed goat and sheep manure": [[165, 169]],
   "Red Kalahari goats": [[170, 186]],
   "Black-head Dorper sheep": [[187, 194]],
+  "Premium Hampshire sheep": [],
   "Boer goats": [[195, 219]],
   "Certified potato seeds": [[220, 237]],
   "Fodder choppers and farm machinery": [[38, 56]]
 };
 
 const additionalProductPhotos = {
+  "Pure Sahiwal, Boran and Brahman cattle": [
+    "photos/IMG-20261216-WA0009.jpg",
+    "photos/IMG-20261216-WA0010.jpg",
+    "photos/IMG-20261216-WA0011.jpg",
+    "photos/IMG-20261216-WA0012.jpg",
+    "photos/IMG-20261216-WA0013.jpg",
+    "photos/IMG-20261216-WA0014.jpg",
+    "photos/IMG-20261216-WA0015.jpg",
+    "photos/IMG-20261216-WA0016.jpg",
+    "photos/IMG-20261216-WA0017.jpg",
+    "photos/IMG-20261216-WA0018.jpg",
+    "photos/IMG-20261216-WA0019.jpg",
+    "photos/IMG-20261216-WA0020.jpg",
+    "photos/IMG-20261216-WA0021.jpg",
+    "photos/IMG-20261216-WA0022.jpg",
+    "photos/IMG-20261216-WA0023.jpg"
+  ],
+  "Premium Hampshire sheep": [
+    "photos/IMG-20261216-WA0003.jpg",
+    "photos/IMG-20261216-WA0004.jpg",
+    "photos/IMG-20261216-WA0006.jpg",
+    "photos/IMG-20261216-WA0008.jpg"
+  ],
   "Red Kalahari goats": [
     "IMG-20261215-WA0249.jpg",
     "IMG-20261215-WA0250.jpg",
@@ -469,14 +521,19 @@ farmProducts.forEach(product => {
     Array.from({ length: end - start + 1 }, (_, offset) => start + offset)
   );
   const mainImageIndex = farmImageUrls.indexOf(product.image);
-  if (mainImageIndex === -1 || !indices.includes(mainImageIndex)) {
+  if (mainImageIndex !== -1 && !indices.includes(mainImageIndex)) {
     throw new Error(`The main image for ${product.title} is not in its photo gallery.`);
   }
   const additionalPhotos = additionalProductPhotos[product.title] || [];
   product.gallery = [
     ...indices.map(index => farmImageUrls[index]),
-    ...additionalPhotos.map(fileName => `fotos/${encodeURIComponent(fileName)}`)
+    ...additionalPhotos.map(fileName =>
+      fileName.includes("/") ? fileName : `fotos/${encodeURIComponent(fileName)}`
+    )
   ];
+  if (!product.gallery.includes(product.image)) {
+    throw new Error(`The main image for ${product.title} is not in its photo gallery.`);
+  }
   assignedPhotoIndices.push(...indices);
 });
 
