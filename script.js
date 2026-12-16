@@ -476,6 +476,7 @@ const productPhotoRanges = {
 
 const additionalProductPhotos = {
   "Pure Sahiwal, Boran and Brahman cattle": [
+    "photos/IMG-20261216-WA0024.jpg",
     "photos/IMG-20261216-WA0009.jpg",
     "photos/IMG-20261216-WA0010.jpg",
     "photos/IMG-20261216-WA0011.jpg",
@@ -493,6 +494,7 @@ const additionalProductPhotos = {
     "photos/IMG-20261216-WA0023.jpg"
   ],
   "Premium Hampshire sheep": [
+    "photos/IMG-20261216-WA0005.jpg",
     "photos/IMG-20261216-WA0003.jpg",
     "photos/IMG-20261216-WA0004.jpg",
     "photos/IMG-20261216-WA0006.jpg",
