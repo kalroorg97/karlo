@@ -204,6 +204,26 @@ const farmProducts = [
     ]
   },
   {
+    category: "Hay & animal feed",
+    title: "Bulk hay and animal feed",
+    image: "foder/5846138355098259491.jpg",
+    imageAlt: "Rows of wrapped fodder bales ready for sale",
+    description: "Bulk hay and animal feed for livestock. Quality hay to support high milk production, with free delivery to your farm.",
+    details: [
+      "Call 0743 752569 or call/WhatsApp 0737 744400."
+    ],
+    offers: [
+      { name: "Lucerne bale (18 kg)", price: "KSh 400" },
+      { name: "Lucerne seeds", price: "KSh 1,250 per kg" },
+      { name: "Boma Rhodes bale (18 kg)", price: "KSh 200" },
+      { name: "Boma Rhodes seeds", price: "KSh 450 per kg" },
+      { name: "Barley bale (15 kg)", price: "KSh 130 per piece" },
+      { name: "Full-corn silage bale (100 kg)", price: "KSh 12 per kg" },
+      { name: "Non-full-corn silage bale (100 kg)", price: "KSh 8 per kg" },
+      { name: "Molasses (20-litre bucket)", price: "KSh 900" }
+    ]
+  },
+  {
     category: "Fodder seeds",
     title: "Fodder seeds",
     image: "New%20folder%20(2)/IMG-20261216-WA0030.jpg",
@@ -507,11 +527,16 @@ const productPhotoRanges = {
   "Boer goats": [[195, 219]],
   "Certified potato seeds": [[220, 237]],
   "Fodder seeds": [],
+  "Bulk hay and animal feed": [],
   "Farm visit appointment": [],
   "Fodder choppers and farm machinery": [[38, 56]]
 };
 
 const additionalProductPhotos = {
+  "Bulk hay and animal feed": [
+    "foder/5846138355098259491.jpg",
+    "foder/5846138355098259492.jpg"
+  ],
   "Fodder seeds": [
     "New%20folder%20(2)/IMG-20261216-WA0025.jpg",
     "New%20folder%20(2)/IMG-20261216-WA0025(1).jpg",
