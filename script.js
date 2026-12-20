@@ -142,8 +142,8 @@ const farmProducts = [
     category: "Dairy cattle",
     title: "Quality dairy cattle",
     image: "New%20folder/IMG-20261215-WA0016.jpg",
-    imageAlt: "Dairy cattle at KALRO DRI Naivasha",
-    description: "Quality dairy breeds available for sale at KALRO DRI Naivasha.",
+    imageAlt: "Dairy cattle at KALRO DTI Naivasha",
+    description: "Quality dairy breeds available for sale at KALRO DTI Naivasha.",
     details: [],
     offers: [
       { name: "Calves", price: "KSh 20,000-35,000" },
@@ -194,7 +194,7 @@ const farmProducts = [
       "Crude protein: 19.98%-21% CP; grows up to 13 ft.",
       "Harvest up to 6 times a year: first harvest after 70-90 days, then every 50 days.",
       "Stated yield: 180-220 tonnes per acre per year; drought tolerant and palatable.",
-      "Located at KALRO DRI Naivasha; deliveries countrywide."
+      "Located at KALRO DTI Naivasha; deliveries countrywide."
     ],
     offers: [
       { name: "Australian Red Napier cutting", price: "KSh 30 each" },
@@ -263,7 +263,7 @@ const farmProducts = [
     title: "Birds on sale",
     image: "New%20folder/IMG-20261215-WA0093.jpg",
     imageAlt: "Geese and poultry at the farm",
-    description: "Healthy, vaccinated birds and breeding pairs from KALRO DRI Naivasha.",
+    description: "Healthy, vaccinated birds and breeding pairs from KALRO DTI Naivasha.",
     details: [],
     offers: [
       { name: "Guinea fowl keet", price: "KSh 250 each" },
@@ -411,7 +411,7 @@ const farmProducts = [
     title: "Red Kalahari goats",
     image: "New%20folder/IMG-20261215-WA0180.jpg",
     imageAlt: "Red Kalahari goat",
-    description: "Fast-growing, hardy goats raised at KALRO DRI Naivasha. Delivery available countrywide; confirm timing and availability.",
+    description: "Fast-growing, hardy goats raised at KALRO DTI Naivasha. Delivery available countrywide; confirm timing and availability.",
     details: [],
     offers: [
       { name: "Kids (5-6 months)", price: "KSh 6,000" },
@@ -485,7 +485,7 @@ const farmProducts = [
     title: "Fodder choppers and farm machinery",
     image: "New%20folder/IMG-20261215-WA0049.jpg",
     imageAlt: "Fodder chopper and farm machinery",
-    description: "Chaff cutters from KALRO DRI Naivasha, with cash and instalment payment options.",
+    description: "Chaff cutters from KALRO DTI Naivasha, with cash and instalment payment options.",
     details: ["Free home delivery, installation and training."],
     offers: [
       { name: "Manual chaff cutter", price: "Cash KSh 17,000 | Deposit KSh 3,400 | Monthly KSh 1,430 × 12" },
