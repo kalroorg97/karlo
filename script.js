@@ -394,8 +394,22 @@ const farmProducts = [
   },
   {
     category: "Goats",
-    title: "Red Kalahari goats",
+    title: "Dairy milk goats",
     image: "New%20folder/IMG-20261215-WA0179.jpg",
+    imageAlt: "Dairy milk goat",
+    description: "Goats advertised for milk production of approximately 3-5 litres a day. Confirm breed, health, production records and availability before ordering.",
+    details: ["Countrywide delivery is advertised as free.", "Availability and final price should be confirmed before payment."],
+    offers: [
+      { name: "Goats (5-7 months)", price: "KSh 6,500-10,000" },
+      { name: "Female", price: "KSh 13,000-18,000" },
+      { name: "Mature male", price: "KSh 12,000-30,000" },
+      { name: "In-kid", price: "KSh 18,000-25,000" }
+    ]
+  },
+  {
+    category: "Goats",
+    title: "Red Kalahari goats",
+    image: "New%20folder/IMG-20261215-WA0180.jpg",
     imageAlt: "Red Kalahari goat",
     description: "Fast-growing, hardy goats raised at KALRO DRI Naivasha. Delivery available countrywide; confirm timing and availability.",
     details: [],
@@ -521,7 +535,8 @@ const productPhotoRanges = {
   "Light Brahma chickens": [[151, 156]],
   "Pigs": [[157, 164]],
   "Decomposed goat and sheep manure": [[165, 169]],
-  "Red Kalahari goats": [[170, 186]],
+  "Dairy milk goats": [[170, 170]],
+  "Red Kalahari goats": [[171, 186]],
   "Black-head Dorper sheep": [[187, 194]],
   "Premium Hampshire sheep": [],
   "Boer goats": [[195, 219]],
