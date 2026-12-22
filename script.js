@@ -205,19 +205,20 @@ const farmProducts = [
   },
   {
     category: "Hay & animal feed",
-    title: "Bulk hay and animal feed",
+    title: "Hay and animal feed available in bulk",
     image: "foder/5846138355098259491.jpg",
     imageAlt: "Rows of wrapped fodder bales ready for sale",
-    description: "Bulk hay and animal feed for livestock. Quality hay to support high milk production, with free delivery to your farm.",
+    description: "Hay and animal feed available in bulk. Quality hay for high milk production, with free delivery to your farm.",
     details: [
-      "Call 0743 752569 or call/WhatsApp 0737 744400."
+      "Call 0743 752569 or call/WhatsApp 0737 744400.",
+      "Free delivery to your farm."
     ],
     offers: [
-      { name: "Lucerne bale (18 kg)", price: "KSh 400" },
+      { name: "Lucerne bale (25 kg)", price: "KSh 400" },
       { name: "Lucerne seeds", price: "KSh 1,250 per kg" },
       { name: "Boma Rhodes bale (18 kg)", price: "KSh 200" },
       { name: "Boma Rhodes seeds", price: "KSh 450 per kg" },
-      { name: "Barley bale (15 kg)", price: "KSh 130 per piece" },
+      { name: "Barley piece (15 kg)", price: "KSh 130" },
       { name: "Full-corn silage bale (100 kg)", price: "KSh 12 per kg" },
       { name: "Non-full-corn silage bale (100 kg)", price: "KSh 8 per kg" },
       { name: "Molasses (20-litre bucket)", price: "KSh 900" }
@@ -395,7 +396,7 @@ const farmProducts = [
   {
     category: "Goats",
     title: "Dairy milk goats",
-    image: "New%20folder/IMG-20261215-WA0179.jpg",
+    image: "goat/5857219340657168670.jpg",
     imageAlt: "Dairy milk goat",
     description: "Goats advertised for milk production of approximately 3-5 litres a day. Confirm breed, health, production records and availability before ordering.",
     details: ["Countrywide delivery is advertised as free.", "Availability and final price should be confirmed before payment."],
@@ -485,16 +486,17 @@ const farmProducts = [
     title: "Fodder choppers and farm machinery",
     image: "New%20folder/IMG-20261215-WA0049.jpg",
     imageAlt: "Fodder chopper and farm machinery",
-    description: "Chaff cutters from KALRO DTI Naivasha, with cash and instalment payment options.",
-    details: ["Free home delivery, installation and training."],
+    description: "Feed chopper options from KALRO DRI Naivasha. Built for farmers and available for cash or Lipa Mosmos (loan) payment.",
+    details: ["Free delivery and installation countrywide.", "Contact KALRO DRI Naivasha to confirm availability and loan terms."],
     offers: [
-      { name: "Manual chaff cutter", price: "Cash KSh 17,000 | Deposit KSh 3,400 | Monthly KSh 1,430 × 12" },
-      { name: "5HP petrol - 2 blades", price: "Cash KSh 28,000 | Deposit KSh 5,600 | Monthly KSh 2,350 × 12" },
-      { name: "7.5HP petrol - 3 blades", price: "Cash KSh 35,000 | Deposit KSh 7,000 | Monthly KSh 2,940 × 12" },
-      { name: "2HP electric - 2 blades", price: "Cash KSh 35,000 | Deposit KSh 7,000 | Monthly KSh 2,940 × 12" },
-      { name: "2HP electric - 3 blades, 2 rollers", price: "Cash KSh 41,000 | Deposit KSh 8,200 | Monthly KSh 3,440 × 12" },
-      { name: "3HP electric - 3 blades, 3 rollers", price: "Cash KSh 45,000 | Deposit KSh 9,000 | Monthly KSh 3,570 × 12" },
-      { name: "5HP electric - 4 blades (heavy duty)", price: "Cash KSh 55,000 | Deposit KSh 11,000 | Monthly KSh 3,700 × 15" }
+      { name: "Petrol feed chopper – 7.5HP", price: "Cash KSh 28,000 | Deposit KSh 5,600 | Monthly KSh 2,350 × 12" },
+      { name: "Electric feed chopper – 3HP", price: "Cash KSh 35,000 | Deposit KSh 6,500 | Monthly KSh 2,940 × 12" },
+      { name: "Electric feed chopper – 5HP", price: "Cash KSh 38,000 | Deposit KSh 7,600 | Monthly KSh 3,200 × 12" },
+      { name: "Imported petrol feed chopper – 7.5HP", price: "Cash KSh 35,000 | Deposit KSh 7,000 | Monthly KSh 2,940 × 12" },
+      { name: "Imported electric feed chopper – 3HP", price: "Cash KSh 41,000 | Deposit KSh 8,200 | Monthly KSh 3,440 × 12" },
+      { name: "Imported electric feed chopper – 5HP", price: "Cash KSh 45,000 | Deposit KSh 9,000 | Monthly KSh 3,570 × 15" },
+      { name: "Imported diesel feed chopper – 7.5HP", price: "Cash KSh 50,000 | Deposit KSh 10,000 | Monthly KSh 3,360 × 15" },
+      { name: "Diesel feed chopper – 10HP", price: "Price, deposit and monthly plan: enquire" }
     ]
   }
 ];
@@ -542,13 +544,13 @@ const productPhotoRanges = {
   "Boer goats": [[195, 219]],
   "Certified potato seeds": [[220, 237]],
   "Fodder seeds": [],
-  "Bulk hay and animal feed": [],
+  "Hay and animal feed available in bulk": [],
   "Farm visit appointment": [],
   "Fodder choppers and farm machinery": [[38, 56]]
 };
 
 const additionalProductPhotos = {
-  "Bulk hay and animal feed": [
+  "Hay and animal feed available in bulk": [
     "foder/5846138355098259491.jpg",
     "foder/5846138355098259492.jpg"
   ],
@@ -565,6 +567,13 @@ const additionalProductPhotos = {
   ],
   "Farm visit appointment": [
     "New%20folder%20(2)/IMG-20261216-WA0032.jpg"
+  ],
+  "Dairy milk goats": [
+    "goat/5857219340657168670.jpg",
+    "goat/5857219340657168671.jpg",
+    "goat/5857219340657168672.jpg",
+    "goat/5857219340657168673.jpg",
+    "goat/5857219340657168674.jpg"
   ],
   "Pure Sahiwal, Boran and Brahman cattle": [
     "photos/IMG-20261216-WA0024.jpg",
@@ -624,6 +633,11 @@ farmProducts.forEach(product => {
       fileName.includes("/") ? fileName : `fotos/${encodeURIComponent(fileName)}`
     )
   ];
+  if (product.title === "Dairy milk goats") {
+    product.gallery = product.gallery.filter(photo =>
+      photo !== "New%20folder/IMG-20261215-WA0179.jpg"
+    );
+  }
   if (!product.gallery.includes(product.image)) {
     throw new Error(`The main image for ${product.title} is not in its photo gallery.`);
   }
